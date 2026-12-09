@@ -1,0 +1,17 @@
+{
+  "name": "BSL Store",
+  "short_name": "BSL Store",
+  "start_url": "/web/",
+  "scope": "/web/",
+  "display": "standalone",
+  "background_color": "#FFFBF5",
+  "theme_color": "#B45309",
+  "icons": [
+    {
+      "src": "/web/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

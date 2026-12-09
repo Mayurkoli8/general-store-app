@@ -1,0 +1,5 @@
+• Opens straight in, no password every time (PIN lock is optional in Settings)
+• Your business logo and colours
+• Sync status moved to Settings
+• Back up to Google Drive (Settings → Backup)
+• Changes from other employees appear within 30 seconds

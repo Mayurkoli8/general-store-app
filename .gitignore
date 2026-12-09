@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.data/
+*.log
+.env
+.env.*
+!.env.example
+apps/mobile/ios/
+apps/mobile/android/
